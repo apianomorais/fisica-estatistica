@@ -73,7 +73,7 @@ SITES = [
      'Minicurso',
      'Vibração, frequências naturais e elementos finitos em Python, na '
      'Semana Universitária da URCA.'),
-    ('urbanicity-gradient-index-ugi', 'pesquisa',
+    ('urbanicity-gradient-index-UGI', 'pesquisa',
      'IGU · Índice de Gradiente de Urbanicidade',
      'Pesquisa',
      'Calculadora aberta do índice publicado em Frontiers of Urban and Rural '
